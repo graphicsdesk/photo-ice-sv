@@ -7,12 +7,86 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "Basketball wins and losses, continued Student Workers of Columbia-United Auto Workers demonstrations, and Fig Magazine and Columbia University Fashion Society’s fall fashion show—the past week on and around Columbia’s campus, as captured by Spectator’s photojournalists."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/GPZK5DDPUBEPTADLYPSVFUWY6M.jpg",
+              "caption": "On Tuesday, the Lenfest Center for the Arts hosted a special screening of “Feito Pipa”—Brazil’s submission for Best International Feature at the 99th Academy Awards. The screening was followed by a Q&A with director Allan Deberton, producer Karen Castanho, and lead actor Yuri Gomes. Elizabeth Ramírez-Soto, associate professor of film and media studies at the School of the Arts, moderated the conversation.",
+              "credit": "Megan Morey."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/NL4ECHCA3JC4ZGLW3HSMMTCRWY.jpg",
+              "caption": "On Nov. 9, men’s basketball faced off against Stonehill College at home, winning 75-55.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/IJYPCHQA7NBU7AMJQK4JKVSGI4.jpg",
+              "caption": "On Saturday, Fig Magazine and Columbia University Fashion Society hosted “A Mind’s Eye” in Earl Hall.",
+              "credit": "Annadele Dyott."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/2GYWNVY4U5EPBB4Q6XHSKYAACU.jpg",
+              "caption": "On Tuesday, the Student Workers of Columbia-United Auto Workers organized a “Rally for a Living Wage” at the Sundial. The demonstration was attended by dozens and preceded the union’s 23rd bargaining session with the University. The union has not reached any new agreements with Columbia.",
+              "credit": "Annadele Dyott."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/IOKVPFEWHBCVTD7PFVXF6E4VU4.jpg",
+              "caption": "Women’s basketball head coach Megan Griffith, CC ’07, returned to the court after a three-game suspension issued by Columbia. Following her return, 15 former Columbia women’s basketball players asked the University to take further action against Griffith for facilitating “a culture of emotional and psychological abuse, the mistreatment of injured players, and the utter disregard for athletes’ mental health.” Women’s basketball suffered its first loss of the season at home Thursday, falling 81-58 to the University of Michigan.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/WSANRA6NHVD5FDIAFYWY6N2UPU.jpg",
+              "caption": "A closer look at the “A Mind’s Eye” fashion show.",
+              "credit": "Annadele Dyott."
+            }
+          },
+          {
+            "type": "text",
+            "value": "Photo Editor Audrea Chen<i> can be contacted at </i><a href=\"mailto:audrea.chen@columbiaspectator.com\"><i>audrea.chen@columbiaspectator.com</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>.</i></b>"
+          }
+        ],
+        "headline": "Week of Nov. 9 in photos",
+        "dek": "The week of Nov. 9 on and around campus.",
+        "date": "November 10th, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a>",
+        "byline2": "Web Design by <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/RHVDJWE5R5AIZJNCLMK5RMZUSY.jpg",
+        "cover_caption": "A view from Alma Mater of the “Rally for a Living Wage” hosted by the Student Workers of Columbia-United Auto Workers at the Sundial.",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1OpuVBdHanHpn9aJkCoSoewRPFkr0rXKlvOE0r2lOmTI/edit?tab=t.0"
       }
     }
   }
