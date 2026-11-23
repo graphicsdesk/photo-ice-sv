@@ -7,12 +7,99 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "As students prepare for Thanksgiving break, events on and off campus remain in full swing. This week, community members took to the streets Tuesday for the Harlem Holiday Lights parade. On campus, students participated in several University forums and discussions in addition to cheering on the Lions in several critical athletic matchups."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/YSVOCR5FPBGBZOTNMN2BHB243A.jpg",
+              "caption": "More than 40 lighted floats traveled through the heart of Harlem along 125th Street on Tuesday, for the Harlem Holiday Lights parade, which stretched from Fifth Avenue to Marginal Street. Community groups and merchants joined to celebrate Harlem’s culture, as well as the beginning of the holiday season.",
+              "credit": "Eliza Lamster."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/R6MOI7KGCFHULIL7UGJZBV26M4.jpg",
+              "caption": "Senior wide receiver Braylon Gardoni makes a tackle during Saturday’s 46-45 overtime win over Cornell. The victory marked six straight wins for the Lions in the Empire State Bowl.",
+              "credit": "Jackson Dilks."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/R3KUNFXWSZE7PLSCXF4OQXPKRQ.jpg",
+              "caption": "The student affairs committee hosted a town hall Tuesday night at Columbia’s Miller Theatre.  The committee as a whole currently comprises 25 student senators, representing Columbia’s 17 schools.",
+              "credit": "Sofia Wadler."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/VC4NT3OMFRESPJONLQEJVGKMBM.jpg",
+              "caption": "Women’s basketball hosted No. 5 Duke University on Saturday night, holding the Blue Devils in a close matchup throughout the first half before eventually falling 71-47.",
+              "credit": "Conor Cavens."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/3PS7VZN3U5CIDOSLGLXRCWKTGU.jpg",
+              "caption": "Columbia’s chapter of the American Association of University Professors hosted a discussion with law professors David Pozen and Joshua Mitts, Business ’18, on Wednesday, entitled “Should Universities Be Democracies? On Governance: A Conversation.” The event was moderated by Türküler Işıksel, associate professor of political science, and offered an opportunity for students and Columbia community members to reflect on the systems that shape universities and campus life.",
+              "credit": "Conor Cavens."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/EFH5TMZFPJHADJ5JWUEUIERUDM.JPG",
+              "caption": "On Monday, the School of International and Public Affairs hosted political journalist Jacob Weisberg, author of “Profiles in Cowardice: A Study of Collaboration in the Trump Era.” Alongside moderator Jameel Jaffer, adjunct professor of law and journalism at the Law School and the inaugural executive director of the Knight First Amendment Institute at Columbia University, Weisberg discussed the pressure President Donald Trump’s administration has exerted on Columbia and perspectives from inside and outside of campus.",
+              "credit": "Audrea Chen"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/XXSR5AKKOVBMZMIKLCAYFYEGYY.jpg",
+              "caption": "Campus entrances have undergone changes as the semester has progressed.",
+              "credit": "Annadele Dyott."
+            }
+          },
+          {
+            "type": "text",
+            "value": "Photo Editor Audrea Chen<i> can be contacted at </i><a href=\"mailto:audrea.chen@columbiaspectator.com\"><i>audrea.chen@columbiaspectator.com</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "Deputy Photo Editor Jackson Dilks <i>can be contacted at jackson</i><a href=\"mailto:audrea.chen@columbiaspectator.com\"><i>.dilks@columbiaspectator.com</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>.</i></b>"
+          }
+        ],
+        "headline": "Week of Nov. 16 in photos",
+        "dek": "Look back at the week of Nov. 16, on and around Columbia.",
+        "date": "November 23rd, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a> and <a href=\"https://www.columbiaspectator.com/contributors/jackson-dilks/\">Jackson Dilks</a>",
+        "byline2": "Web Design by <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/D73HS2SADBHNNE7M633YFMJUF4.JPG",
+        "cover_caption": "A sliver of sunlight on Low Library, reflected on the Low Plaza fountains.",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1_NU7pcIBugeaATuv8MwR7xkCk89BjTzyOYw3q9qMNv4/edit?usp=sharing"
       }
     }
   }
