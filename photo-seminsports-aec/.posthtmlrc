@@ -7,12 +7,229 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "As the semester winds down, take a look back at the semester’s top games across Columbia’s in-season teams. The Lions have faced a tumultuous season across sports stages—from the Levien Gymnasium to the Baker Athletic Complex—with players and coaches challenged in the Ivy League and beyond. As Columbia’s teams worked hard to bring home wins to Morningside Heights, fans cheered on for the Light Blue."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/4Q5E25SARBFWLBQY66D6FQ7KJM.jpg",
+              "caption": "Women’s basketball suffered a devastating <a href=\"https://www.columbiaspectator.com/sports/2026/11/13/womens-basketball-falls-81-58-to-no-2-michigan-as-megan-griffith-cc-07-returns/\">81-58 loss</a> Nov. 12 against the University of Michigan. Senior guard Riley Weiss scored a game-high of 23 points, but the effort was not enough to upset the highest-ranked Associated Press opponent in program history.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/QTAWHZAK35EWVCUE5SR2Q76PX4.jpg",
+              "caption": "Volleyball saw improvements from its winless 2025 season, ending the 2026 season with a 4-10 conference record Nov. 14t. Pictured above is sophomore outside hitter Elena Maynulet during the Lions’ first win of the season against Dartmouth. Maynulet totaled 13 kills in the season overall.",
+              "credit": "Elaine Shen."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/NRRNEXYN6ZE7RPX7RAMGBZW2J4.jpg",
+              "caption": "Football ended the 2026 season seventh in the Ivy League, going 5-5. While the team did not see the same success that it did in the 2024 season, the offense became more productive overall, with a 7.2-point increase in points per game in comparison to last year. Additionally, first-year Bryce Coleman finished the season with the Ivy League record for rookie receiving touchdowns.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/BUQDCPYIKZFA5N3HYHORORGAUU.jpg",
+              "caption": "Junior midfielder Luke Zielinski strikes during a game against Hofstra University, where the Lions won 2-0 on Oct. 27. Men’s soccer ended its season with a record of 5-5-5, its highest win rate since 2019, but remained winless in the Ivy League.",
+              "credit": "Georgia Paulos."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/Y6EAW62H3FDCHCJQJXEN34UD2I.jpg",
+              "caption": "Women’s swim has had a mixed start to the 2026-27 season, standing 3-3. Women’s swim currently consists of nine first-years and 24 returning swimmers, making up for the loss of eight seniors from the 2025-26 season. While the Light Blue started the season with two consecutive nonconference wins, it has found less success in Ivy League conference meets.",
+              "credit": "Ming Yuan."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/X2RVAIYVN5BVLMAWUHI6DH5Y5I.jpg",
+              "caption": "Field hockey ended the season with its highest win total since 2017, but fell short of a spot in the Ivy League tournament. While the Lions had a series of dominating performances, the team finished with a 9-6 overall record and 3-4 in the Ivy League.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/WHZJ2F4ENJBWTOC2AMH47S4KBI.jpg",
+              "caption": "Junior guard Nasi Simmons dribbles past a defender during Columbia’s matchup against the University of Michigan on Nov. 12.",
+              "credit": "Elaine Shen."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/2A7CNADDIBGM3HKCLIA4ZBWLQY.jpg",
+              "caption": "Columbia men’s and women’s fencing look to reclaim the national title, which they last held in 2019. Fencing opened the season with a clean sweep at the Columbia Invitational against Long Island University, Hunter College, and New Jersey Institute of Technology. While men’s fencing won all seven rounds at the Penn Elite Invitational, which took place Nov. 14 and 15, women’s fencing secured six of its seven matches, suffering a narrow loss to Cornell.",
+              "credit": "Georgia Paulos."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/5EMD5QSXQZA7JI47CY6AQ5RDWY.jpg",
+              "caption": "Sammie Moncion slide tackles a Dartmouth player during a <a href=\"https://www.columbiaspectator.com/sports/2026/10/06/womens-soccer-bounces-back-with-2-0-shutout-victory-over-dartmouth/\">2-0 victory</a> for the Lions on Oct. 3. Women’s soccer finished the season 4-1-2 in conference play, advancing to the Ivy League championship before <a href=\"https://www.columbiaspectator.com/sports/2026/11/17/womens-soccer-falls-to-brown-in-ivy-league-tournament-final-after-semifinal-win-over-princeton/\">falling in the final</a> to Brown.",
+              "credit": "Megan Morey."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/QLYAQOEYW5DYZGWTMOAQKF36DI.jpg",
+              "caption": "Junior guard Gerard O’Keefe nets a three-pointer in a game-high 22 points during <a href=\"https://www.columbiaspectator.com/sports/2026/11/16/mens-basketball-dominates-with-back-to-back-double-digit-wins/\">Columbia’s win over Stonehill </a>College Nov. 9<a href=\"https://www.columbiaspectator.com/sports/2026/11/16/mens-basketball-dominates-with-back-to-back-double-digit-wins/\">.</a> The Light Blue notched a 20-point win despite trailing at the half. Men’s basketball has had a thrilling start to its season, winning four of their first five games, including a <a href=\"https://www.columbiaspectator.com/sports/2026/11/18/mens-basketball-upsets-northwestern-for-first-big-ten-win-since-1969/\">win over Northwestern</a> University that marked the first victory over an original Big Ten opponent in more than 50 years.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/X6AVDUBOHBAEPNH6G2M76COCVM.jpg",
+              "caption": "Men’s swimming began its season with a <a href=\"https://www.columbiaspectator.com/sports/2026/11/14/mens-swimming-and-diving-has-up-and-down-season-opening-meet/\">win over Dartmouth</a> when it hosted the Big Green and the Princeton Tigers during a Nov. 6 and 7 tri-meet. The team is in pursuit of its first winning season since the 2022-23 campaign.",
+              "credit": "Conor Cavens."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/4676OSFXOJBFTBVWIU6BWA5ZR4.jpg",
+              "caption": "Columbia suspended women’s basketball head coach Megan Griffith, CC ’07, for three games at the beginning of the season. The Light Blue won all of its games during her absence but have lost the first three since her return, albeit all at the helm of ranked teams.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/W7GEZRNYQ5CV7BAP77JFM7Z5CM.jpg",
+              "caption": "Homecoming saw the Light Blue take to the gridiron against Dartmouth, <a href=\"https://www.columbiaspectator.com/sports/2026/10/24/football-suffers-homecoming-hiccup-falls-to-dartmouth-38-18/\">falling</a> to the Big Green 38-18 on Oct. 24. The Lions have not won a Homecoming game since 2021.",
+              "credit": "Elaine Shen."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/JYKHN3FTH5CLZAMZKLNQ4OTQGA.jpg",
+              "caption": "Columbia faltered against Yale, <a href=\"https://www.columbiaspectator.com/sports/2026/10/26/mens-soccer-falls-to-yale-in-seasons-last-home-ivy-contest/\">notching a 1-0 defeat</a> in its last Ivy League home matchup of the season on Oct. 24.",
+              "credit": "Elaine Shen."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/DWM5TU6NTNAJDNN3HOIFGCNBKY.jpg",
+              "caption": "First-year setter Claire Mo sets the ball during volleyball’s loss to Harvard early in the season on Oct. 9. The Lions rebounded, though,<a href=\"https://www.columbiaspectator.com/sports/2026/11/19/volleyball-wraps-up-season-with-conference-wins-against-dartmouth-and-harvard/\"> besting </a>the Crimson in a five-set victory in the rematch on Nov. 14.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/Y3JTFLCMHFCODBVIAWJQ3NR3PM.jpg",
+              "caption": "The Lions celebrate after netting a goal in their <a href=\"https://www.columbiaspectator.com/sports/2026/10/06/womens-soccer-bounces-back-with-2-0-shutout-victory-over-dartmouth/\">2-0 victory</a> over Dartmouth at Rocco B. Commisso Stadium Oct. 3.",
+              "credit": "Megan Morey."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/GKA5XG2FDZHYHD55OD2XY2B66U.jpg",
+              "caption": "Columbia women’s swimming and diving <a href=\"https://www.columbiaspectator.com/sports/2026/11/13/womens-swimming-and-diving-plunges-into-the-2026-27-season/\">recorded</a> a decisive 180-115 victory over New York University in the season opener on Oct. 30.",
+              "credit": "Ming Yuan."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/7APMW64HAJH2NC2EJXWGI3FQKE.jpg",
+              "caption": "Griffith instructs senior guard Fliss Henderson during Columbia’s <a href=\"https://www.columbiaspectator.com/sports/2026/11/21/womens-basketball-falls-to-no-5-duke-71-47-despite-close-first-half/\">71-47 loss</a> to No. 5 Duke on Nov. 21.",
+              "credit": "Conor Cavens."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/BCI7FCALUNCW7HUXWBFXZHWVA4.jpg",
+              "caption": "Sophomore midfielder Stepan Kapranov watches as possession is contested during a <a href=\"https://www.columbiaspectator.com/sports/2026/10/07/mens-soccer-draws-brown-following-late-equalizer/\">1-1 draw</a> against visiting Brown on Oct. 6.",
+              "credit": "Elly Gao."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/7HHUIT2TBRDTFJLMB42YZHWDUI.jpg",
+              "caption": "The Cornell marching band looks on as the Lions successfully block a field goal attempt by the Big Red. Columbia notched a suspenseful <a href=\"https://www.columbiaspectator.com/sports/2026/11/21/football-finishes-season-with-an-overtime-thriller-ekes-out-46-45-nail-biter-over-cornell/\">46-45 overtime victory</a> in their final game of the season on Nov. 21.",
+              "credit": "Jackson Dilks."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/JCUQC64T4ZBBXJTJ23FX7XT3XU.jpg",
+              "caption": "Columbia dance has spent the season generating school spirit and pride on the sidelines of football and basketball matchups.",
+              "credit": "100%"
+            }
+          },
+          {
+            "type": "text",
+            "value": "The sports season often goes overlooked against the geography of Columbia’s sprawling libraries and its rigorous environment. However, Columbia’s spirit rides along with our athletes, as they travel near and far to represent the Light Blue. While students gear up for finals, some of Columbia’s student-athletes are gearing up to compete over winter break, with more than 20 sporting events slotted for late December through mid-January."
+          },
+          {
+            "type": "text",
+            "value": "Photo Editor Audrea Chen<i> can be contacted at </i><a href=\"mailto:audrea.chen@columbiaspectator.com\"><i>audrea.chen@columbiaspectator.com</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "Deputy Photo Editor Jackson Dilks <i>can be contacted at </i><a href=\"mailto:jackson.dilks@columbiaspectator.com\"><i>jackson.dilks@columbiaspectator.com</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>.</i></b>"
+          }
+        ],
+        "headline": "In Focus: Semester in Sports",
+        "dek": "Look back at how Columbia’s sports teams fared this semester, as documented by Spectator’s photojournalists.",
+        "date": "November 23rd, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a> and <a href=\"https://www.columbiaspectator.com/contributors/jackson-dilks/\">Jackson Dilks</a>",
+        "byline2": "Web Design by <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/ESLCQMYMFRFKZEE3H7OVK4M2NA.jpg",
+        "cover_caption": "Roaree, bringing energy to Columbia’s fans.",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1rz2qMNKAWcpB6WCRdUe0Lgkr3rzS5-d2rui8vHUAgeE/edit?tab=t.0"
       }
     }
   }
